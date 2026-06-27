@@ -1,0 +1,32 @@
+# --- AL ---
+*.app
+.alpackages/
+.altestrunner/
+.snapshots/
+.alcache/
+.altemplates/
+launch.json
+rad.json
+al-extension/.vscode/launch.json
+al-extension/.vscode/.alcache/
+al-extension/.vscode/.altemplates/
+
+# --- Node / TypeScript (mcp-server) ---
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Secrets / local config ---
+.env
+.env.local
+*.local.json
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.bak

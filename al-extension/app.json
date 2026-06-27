@@ -1,0 +1,33 @@
+{
+  "id": "f3a8b21c-9d47-4e6a-b0c2-7d5e1f4a9c83",
+  "name": "MCP Manufacturing Examples",
+  "publisher": "GMSOFT Limited",
+  "version": "1.0.0.0",
+  "brief": "Custom API pages + OData actions that expose BC manufacturing data to AI agents via MCP.",
+  "description": "Companion AL extension for 'How to Use AI and MCP to Automate Your Shop Floor'. Adds API pages for production orders and work-centre load with pre-computed signals (isOverdue, completionPct, loadPct), and an OData action codeunit to release/replan production orders with standard validation. Example/teaching code. MIT licensed.",
+  "privacyStatement": "https://gmsoft.co.uk/privacy",
+  "EULA": "https://github.com/GmsoftLtd/MCP-Manufacturing-Examples/blob/main/LICENSE",
+  "help": "https://insidebusinesscentral.com/how-to-use-business-central-mcp-server/",
+  "url": "https://github.com/GmsoftLtd/MCP-Manufacturing-Examples",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "28.0.0.0",
+  "application": "28.0.0.0",
+  "idRanges": [
+    {
+      "from": 50400,
+      "to": 50499
+    }
+  ],
+  "contextSensitiveHelpUrl": "https://insidebusinesscentral.com/how-to-use-business-central-mcp-server/",
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}

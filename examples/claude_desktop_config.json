@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "bc-manufacturing": {
+      "command": "node",
+      "args": [
+        "C:/path/to/MCP-Manufacturing-Examples/mcp-server/dist/index.js"
+      ],
+      "env": {
+        "BC_TENANT_ID": "00000000-0000-0000-0000-000000000000",
+        "BC_CLIENT_ID": "00000000-0000-0000-0000-000000000000",
+        "BC_CLIENT_SECRET": "your-client-secret",
+        "BC_ENVIRONMENT": "SANDBOX",
+        "BC_COMPANY_NAME": "CRONUS"
+      }
+    }
+  }
+}

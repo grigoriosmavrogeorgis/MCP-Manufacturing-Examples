@@ -1,0 +1,29 @@
+{
+  "name": "bc-mcp-manufacturing",
+  "version": "1.0.0",
+  "description": "Example Model Context Protocol (MCP) server that bridges an AI agent to Business Central manufacturing data.",
+  "license": "MIT",
+  "author": "GMSOFT Limited",
+  "type": "module",
+  "bin": {
+    "bc-mcp-manufacturing": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}
