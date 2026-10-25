@@ -1,5 +1,7 @@
 # MCP Manufacturing Examples for Business Central
 
+**GMSOFT Manufacturing Suite for Business Central:** https://gmsoftdynamics.com/apps/manufacturing-suite/ | **All GMSOFT apps:** https://gmsoftdynamics.com/apps/compare/
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Business Central](https://img.shields.io/badge/BC-v27+-blue.svg)](https://learn.microsoft.com/en-us/dynamics365/business-central/)
 [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-7c3aed.svg)](https://modelcontextprotocol.io)
