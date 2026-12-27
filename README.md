@@ -74,9 +74,9 @@ This is **example / teaching code**, MIT-licensed, meant to be read and adapted 
 
 ## Related GMSOFT open-source
 
-- [bc-safety-stock](https://github.com/GmsoftLtd/bc-safety-stock) — how much buffer to hold
-- [bc-eoq-calculator](https://github.com/GmsoftLtd/bc-eoq-calculator) — how much to order
-- [bc-reorder-point](https://github.com/GmsoftLtd/bc-reorder-point) — when to order
+- [bc-safety-stock](https://github.com/grigoriosmavrogeorgis/bc-safety-stock) — how much buffer to hold
+- [bc-eoq-calculator](https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator) — how much to order
+- [bc-reorder-point](https://github.com/grigoriosmavrogeorgis/bc-reorder-point) — when to order
 
 ## License
 
